@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tejashwini T R | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Main">
+      <a class="brand" href="index.html">Tejashwini T R</a>
+      <button class="menu-toggle" id="menu-toggle" type="button">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a class="active" href="contact.html">Get in touch</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="band">
+      <div class="inner split">
+        <div>
+          <p class="kicker">Contact</p>
+          <h1>Get in touch</h1>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> tejashwinitr2021@gmail.com</li>
+            <li><strong>Phone:</strong> 9008731764</li>
+            <li><strong>Location:</strong> Bengaluru, Karnataka</li>
+          </ul>
+        </div>
+        <form id="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name">
+          <p class="field-error" id="name-error"></p>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email">
+          <p class="field-error" id="email-error"></p>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message"></textarea>
+          <p class="field-error" id="message-error"></p>
+
+          <button class="btn btn-primary" type="submit">Send</button>
+          <p class="banner" id="form-banner" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <p class="wordmark">Tejashwini T R</p>
+      <p>Contact · Web Technology Lab</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
