@@ -1,8 +1,3 @@
-/* script.js
-   - jQuery: mobile menu open/close
-   - Vanilla JavaScript: contact form validation */
-
-/* ---------- jQuery: mobile navigation ---------- */
 $(function () {
   $("#menu-toggle").on("click", function () {
     $("#nav-links").toggleClass("open");
@@ -13,7 +8,6 @@ $(function () {
   });
 });
 
-/* ---------- Vanilla JS: contact form validation ---------- */
 (function () {
   var form = document.getElementById("contact-form");
   if (!form) return;
@@ -38,7 +32,6 @@ $(function () {
     var email = document.getElementById("email").value.trim();
     var message = document.getElementById("message").value.trim();
     var valid = true;
-
     showError("name-error", "");
     showError("email-error", "");
     showError("message-error", "");
@@ -49,23 +42,19 @@ $(function () {
       showError("name-error", "Please enter your name (at least 2 letters).");
       valid = false;
     }
-
     if (!isEmail(email)) {
       showError("email-error", "Please enter a valid email address.");
       valid = false;
     }
-
     if (message.length < 10) {
       showError("message-error", "Message should be at least 10 characters.");
       valid = false;
     }
-
     if (!valid) {
       banner.textContent = "Please fix the highlighted fields.";
       banner.className = "banner bad show";
       return;
     }
-
     form.reset();
     banner.textContent = "Thank you, " + name + ".";
     banner.className = "banner ok show";
